@@ -1,0 +1,285 @@
+{
+  "contracts_in_sample": 24,
+  "weekend_contracts": 8,
+  "strike_series": 136,
+  "strike_minutes": 8024,
+  "informative_strike_minutes": 6333,
+  "days": [
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17"
+  ],
+  "ask_assumption_check_share_spread_1c_dec17_noon": 0.991,
+  "outcome_agreement_kalshi_vs_coinbase": 0.993,
+  "q1_forecasting": {
+    "contracts": 18,
+    "strike_minutes": 6077,
+    "all_minutes": {
+      "market": {
+        "brier": 0.1049,
+        "logloss": 0.3323
+      },
+      "model_rv24": {
+        "brier": 0.1057,
+        "logloss": 0.3323
+      },
+      "model_rv6": {
+        "brier": 0.1085,
+        "logloss": 0.3443
+      },
+      "model_iv_prev": {
+        "brier": 0.1073,
+        "logloss": 0.3398
+      }
+    },
+    "at_30_min_left": {
+      "market": {
+        "brier": 0.1036,
+        "logloss": 0.3313
+      },
+      "model_rv24": {
+        "brier": 0.1059,
+        "logloss": 0.3332
+      },
+      "model_rv6": {
+        "brier": 0.112,
+        "logloss": 0.3569
+      },
+      "model_iv_prev": {
+        "brier": 0.1071,
+        "logloss": 0.3431
+      }
+    },
+    "at_30_min_left_n": 103,
+    "brier_ivprev_minus_rv24_mean": 0.0006,
+    "brier_ivprev_minus_rv24_ci95": [
+      -0.0024,
+      0.0038
+    ],
+    "contracts_where_ivprev_beats_rv24": 9,
+    "brier_market_minus_ivprev_mean": -0.0009,
+    "brier_market_minus_ivprev_ci95": [
+      -0.0059,
+      0.0043
+    ],
+    "vol_forecast_abs_error": {
+      "rv24": 0.091,
+      "rv6": 0.154,
+      "iv_prev": 0.08
+    },
+    "same_hour_yesterday": {
+      "contracts": 20,
+      "strike_minutes": 7080,
+      "brier": {
+        "market": 0.1222,
+        "model_rv24": 0.1242,
+        "model_iv_yday": 0.1214
+      },
+      "brier_iv_yday_minus_rv24_mean": -0.0022,
+      "brier_iv_yday_minus_rv24_ci95": [
+        -0.0121,
+        0.005
+      ],
+      "contracts_where_iv_yday_beats_rv24": "8 of 20",
+      "vol_forecast_abs_error": {
+        "rv24": 0.197,
+        "iv_yday": 0.153
+      }
+    },
+    "weekday_by_hour_est": {
+      "10": {
+        "iv_median": 0.936,
+        "realized_in_hour": 1.103,
+        "rv24": 0.645
+      },
+      "11": {
+        "iv_median": 0.907,
+        "realized_in_hour": 0.935,
+        "rv24": 0.668
+      },
+      "12": {
+        "iv_median": 0.654,
+        "realized_in_hour": 0.784,
+        "rv24": 0.679
+      },
+      "13": {
+        "iv_median": 0.607,
+        "realized_in_hour": 0.654,
+        "rv24": 0.678
+      }
+    },
+    "iv_median_corr_with_realized_in_hour": 0.958
+  },
+  "q2_gap_and_smile": {
+    "contracts": 24,
+    "median_iv_over_rv24": 1.037,
+    "contracts_with_iv_below_rv24": 11,
+    "median_iv_weekend": 0.367,
+    "median_iv_weekday": 0.735,
+    "median_rv24_weekend": 0.401,
+    "median_rv24_weekday": 0.676,
+    "median_iv_over_rv24_weekend": 0.963,
+    "median_iv_over_rv24_weekday": 1.278,
+    "iv_ratio_by_minutes_left": {
+      "weekday": {
+        "(0, 5]": 0.843,
+        "(5, 15]": 0.902,
+        "(15, 30]": 0.981,
+        "(30, 45]": 1.02,
+        "(45, 60]": 1.034
+      },
+      "weekend": {
+        "(0, 5]": 0.796,
+        "(5, 15]": 0.891,
+        "(15, 30]": 0.958,
+        "(30, 45]": 0.995,
+        "(45, 60]": 1.057
+      }
+    },
+    "iv_ratio_by_distance_usd": {
+      "0": 0.821,
+      "100": 0.931,
+      "200": 0.993,
+      "300": 1.046,
+      "400": 1.062,
+      "500": 1.077,
+      "600": 1.118,
+      "700": 1.158
+    },
+    "iv_ratio_by_distance_usd_prices_10_to_90c": {
+      "0": 0.824,
+      "100": 0.938,
+      "200": 1.0,
+      "300": 1.043,
+      "400": 1.042,
+      "500": 1.096
+    },
+    "smile_slope_per_100usd_median": 0.029,
+    "contracts_with_upward_smile": "21 of 24"
+  },
+  "q3_edge": {
+    "model_rv24|every_minute": {
+      "trades": 3350,
+      "total_pnl_usd_per_contract_traded": -5.58,
+      "pnl_per_trade_cents": -0.17,
+      "contracts_positive": "9 of 18",
+      "per_contract_mean_ci95": [
+        -10.04,
+        9.93
+      ]
+    },
+    "model_rv24|every_minute_edge_over_3c": {
+      "trades": 1256,
+      "total_pnl_usd_per_contract_traded": -10.65,
+      "pnl_per_trade_cents": -0.85,
+      "contracts_positive": "7 of 18",
+      "per_contract_mean_ci95": [
+        -5.44,
+        4.71
+      ]
+    },
+    "model_rv24|once_at_30_min_left": {
+      "trades": 61,
+      "total_pnl_usd_per_contract_traded": -1.52,
+      "pnl_per_trade_cents": -2.49,
+      "contracts_positive": "7 of 18",
+      "per_contract_mean_ci95": [
+        -0.4,
+        0.23
+      ]
+    },
+    "model_rv6|every_minute": {
+      "trades": 3654,
+      "total_pnl_usd_per_contract_traded": -111.18,
+      "pnl_per_trade_cents": -3.04,
+      "contracts_positive": "8 of 18",
+      "per_contract_mean_ci95": [
+        -16.84,
+        4.09
+      ]
+    },
+    "model_rv6|every_minute_edge_over_3c": {
+      "trades": 1755,
+      "total_pnl_usd_per_contract_traded": -77.6,
+      "pnl_per_trade_cents": -4.42,
+      "contracts_positive": "6 of 18",
+      "per_contract_mean_ci95": [
+        -10.77,
+        1.7
+      ]
+    },
+    "model_rv6|once_at_30_min_left": {
+      "trades": 67,
+      "total_pnl_usd_per_contract_traded": -4.8,
+      "pnl_per_trade_cents": -7.16,
+      "contracts_positive": "5 of 18",
+      "per_contract_mean_ci95": [
+        -0.57,
+        0.05
+      ]
+    },
+    "model_iv_prev|every_minute": {
+      "trades": 3485,
+      "total_pnl_usd_per_contract_traded": -41.33,
+      "pnl_per_trade_cents": -1.19,
+      "contracts_positive": "7 of 18",
+      "per_contract_mean_ci95": [
+        -15.94,
+        11.28
+      ]
+    },
+    "model_iv_prev|every_minute_edge_over_3c": {
+      "trades": 1461,
+      "total_pnl_usd_per_contract_traded": -69.01,
+      "pnl_per_trade_cents": -4.72,
+      "contracts_positive": "7 of 18",
+      "per_contract_mean_ci95": [
+        -10.82,
+        2.91
+      ]
+    },
+    "model_iv_prev|once_at_30_min_left": {
+      "trades": 66,
+      "total_pnl_usd_per_contract_traded": -1.31,
+      "pnl_per_trade_cents": -1.99,
+      "contracts_positive": "7 of 18",
+      "per_contract_mean_ci95": [
+        -0.38,
+        0.26
+      ]
+    },
+    "model_iv_yday|every_minute": {
+      "trades": 4237,
+      "total_pnl_usd_per_contract_traded": 133.63,
+      "pnl_per_trade_cents": 3.15,
+      "contracts_positive": "15 of 20",
+      "per_contract_mean_ci95": [
+        -5.09,
+        21.58
+      ]
+    },
+    "model_iv_yday|every_minute_edge_over_3c": {
+      "trades": 1983,
+      "total_pnl_usd_per_contract_traded": 62.2,
+      "pnl_per_trade_cents": 3.14,
+      "contracts_positive": "12 of 20",
+      "per_contract_mean_ci95": [
+        -3.61,
+        10.24
+      ]
+    },
+    "model_iv_yday|once_at_30_min_left": {
+      "trades": 76,
+      "total_pnl_usd_per_contract_traded": 5.58,
+      "pnl_per_trade_cents": 7.34,
+      "contracts_positive": "11 of 20",
+      "per_contract_mean_ci95": [
+        -0.09,
+        0.71
+      ]
+    }
+  }
+}

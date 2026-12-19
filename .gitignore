@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Raw downloads can be large; keep them out of git and regenerate with src/fetch_*.py
+data/raw/**/*.json
+data/raw/**/*.csv
+!data/raw/**/.gitkeep
+# Small hand-saved first-look data: keep in git, it is hard to download again
+!data/raw/kalshi/webfetch/
+!data/raw/kalshi/webfetch/**/
+!data/raw/kalshi/webfetch/**/*.csv
+!data/raw/btc/webfetch/
+!data/raw/btc/webfetch/*.csv
+# Wider sample (Dec 12 to 17): contract plan; the .txt price copies are kept by default
+!data/raw/kalshi/webfetch/plan.json
+!data/raw/kalshi/webfetch/plan_full_day.json

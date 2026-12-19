@@ -1,0 +1,46 @@
+{
+  "event": "KXBTCD-26DEC1712",
+  "settle": 45698.03,
+  "strikes": 9,
+  "minutes": 59,
+  "sigma_24h": 0.695,
+  "sigma_6h": 0.83,
+  "median_iv": 0.59,
+  "median_abs_gap_informative": 0.0281,
+  "mean_gap_informative": -0.0012,
+  "share_buy_yes_edge_after_fee": 0.341,
+  "share_sell_yes_edge_after_fee": 0.328,
+  "ladder_violations": 0,
+  "brier_market_mid": 0.0711,
+  "brier_model_24h": 0.0788,
+  "spot_range": [
+    45407.18,
+    45838.43
+  ],
+  "gap_by_distance": {
+    "-400": 0.0142,
+    "-300": 0.0312,
+    "-200": 0.0439,
+    "-100": 0.0422,
+    "0": -0.0055,
+    "100": -0.0475,
+    "200": -0.0425,
+    "300": -0.0257,
+    "400": -0.0094,
+    "500": 0.0015
+  },
+  "iv_by_minutes_left": {
+    "(0, 5]": 0.463,
+    "(5, 15]": 0.504,
+    "(15, 30]": 0.562,
+    "(30, 45]": 0.596,
+    "(45, 60]": 0.63
+  },
+  "abs_gap_by_minutes_left": {
+    "(0, 5]": 0.0663,
+    "(5, 15]": 0.062,
+    "(15, 30]": 0.0372,
+    "(30, 45]": 0.0281,
+    "(45, 60]": 0.0166
+  }
+}

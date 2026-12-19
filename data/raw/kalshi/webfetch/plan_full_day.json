@@ -1,0 +1,762 @@
+[
+ {
+  "event": "KXBTCD-26DEC1300",
+  "day": "13",
+  "hour_est": 0,
+  "open": 1797134400,
+  "close": 1797138000,
+  "spot_open": 47935.06,
+  "strikes": [
+   47800,
+   47900,
+   48000
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1300-T47799.99",
+   "KXBTCD-26DEC1300-T47899.99",
+   "KXBTCD-26DEC1300-T47999.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1300-T47799.99,KXBTCD-26DEC1300-T47899.99,KXBTCD-26DEC1300-T47999.99&start_ts=1797134400&end_ts=1797138000&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1301",
+  "day": "13",
+  "hour_est": 1,
+  "open": 1797138000,
+  "close": 1797141600,
+  "spot_open": 48515.51,
+  "strikes": [
+   48400,
+   48500,
+   48600
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1301-T48399.99",
+   "KXBTCD-26DEC1301-T48499.99",
+   "KXBTCD-26DEC1301-T48599.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1301-T48399.99,KXBTCD-26DEC1301-T48499.99,KXBTCD-26DEC1301-T48599.99&start_ts=1797138000&end_ts=1797141600&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1302",
+  "day": "13",
+  "hour_est": 2,
+  "open": 1797141600,
+  "close": 1797145200,
+  "spot_open": 48433.82,
+  "strikes": [
+   48300,
+   48400,
+   48500
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1302-T48299.99",
+   "KXBTCD-26DEC1302-T48399.99",
+   "KXBTCD-26DEC1302-T48499.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1302-T48299.99,KXBTCD-26DEC1302-T48399.99,KXBTCD-26DEC1302-T48499.99&start_ts=1797141600&end_ts=1797145200&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1303",
+  "day": "13",
+  "hour_est": 3,
+  "open": 1797145200,
+  "close": 1797148800,
+  "spot_open": 48304.12,
+  "strikes": [
+   48200,
+   48300,
+   48400
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1303-T48199.99",
+   "KXBTCD-26DEC1303-T48299.99",
+   "KXBTCD-26DEC1303-T48399.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1303-T48199.99,KXBTCD-26DEC1303-T48299.99,KXBTCD-26DEC1303-T48399.99&start_ts=1797145200&end_ts=1797148800&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1304",
+  "day": "13",
+  "hour_est": 4,
+  "open": 1797148800,
+  "close": 1797152400,
+  "spot_open": 48601.38,
+  "strikes": [
+   48500,
+   48600,
+   48700
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1304-T48499.99",
+   "KXBTCD-26DEC1304-T48599.99",
+   "KXBTCD-26DEC1304-T48699.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1304-T48499.99,KXBTCD-26DEC1304-T48599.99,KXBTCD-26DEC1304-T48699.99&start_ts=1797148800&end_ts=1797152400&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1305",
+  "day": "13",
+  "hour_est": 5,
+  "open": 1797152400,
+  "close": 1797156000,
+  "spot_open": 48222.13,
+  "strikes": [
+   48100,
+   48200,
+   48300
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1305-T48099.99",
+   "KXBTCD-26DEC1305-T48199.99",
+   "KXBTCD-26DEC1305-T48299.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1305-T48099.99,KXBTCD-26DEC1305-T48199.99,KXBTCD-26DEC1305-T48299.99&start_ts=1797152400&end_ts=1797156000&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1306",
+  "day": "13",
+  "hour_est": 6,
+  "open": 1797156000,
+  "close": 1797159600,
+  "spot_open": 48193.88,
+  "strikes": [
+   48100,
+   48200,
+   48300
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1306-T48099.99",
+   "KXBTCD-26DEC1306-T48199.99",
+   "KXBTCD-26DEC1306-T48299.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1306-T48099.99,KXBTCD-26DEC1306-T48199.99,KXBTCD-26DEC1306-T48299.99&start_ts=1797156000&end_ts=1797159600&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1307",
+  "day": "13",
+  "hour_est": 7,
+  "open": 1797159600,
+  "close": 1797163200,
+  "spot_open": 47710.52,
+  "strikes": [
+   47600,
+   47700,
+   47800
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1307-T47599.99",
+   "KXBTCD-26DEC1307-T47699.99",
+   "KXBTCD-26DEC1307-T47799.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1307-T47599.99,KXBTCD-26DEC1307-T47699.99,KXBTCD-26DEC1307-T47799.99&start_ts=1797159600&end_ts=1797163200&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1308",
+  "day": "13",
+  "hour_est": 8,
+  "open": 1797163200,
+  "close": 1797166800,
+  "spot_open": 47648.68,
+  "strikes": [
+   47500,
+   47600,
+   47700
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1308-T47499.99",
+   "KXBTCD-26DEC1308-T47599.99",
+   "KXBTCD-26DEC1308-T47699.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1308-T47499.99,KXBTCD-26DEC1308-T47599.99,KXBTCD-26DEC1308-T47699.99&start_ts=1797163200&end_ts=1797166800&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1309",
+  "day": "13",
+  "hour_est": 9,
+  "open": 1797166800,
+  "close": 1797170400,
+  "spot_open": 47778.77,
+  "strikes": [
+   47700,
+   47800,
+   47900
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1309-T47699.99",
+   "KXBTCD-26DEC1309-T47799.99",
+   "KXBTCD-26DEC1309-T47899.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1309-T47699.99,KXBTCD-26DEC1309-T47799.99,KXBTCD-26DEC1309-T47899.99&start_ts=1797166800&end_ts=1797170400&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1314",
+  "day": "13",
+  "hour_est": 14,
+  "open": 1797184800,
+  "close": 1797188400,
+  "spot_open": 47891.88,
+  "strikes": [
+   47800,
+   47900,
+   48000
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1314-T47799.99",
+   "KXBTCD-26DEC1314-T47899.99",
+   "KXBTCD-26DEC1314-T47999.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1314-T47799.99,KXBTCD-26DEC1314-T47899.99,KXBTCD-26DEC1314-T47999.99&start_ts=1797184800&end_ts=1797188400&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1315",
+  "day": "13",
+  "hour_est": 15,
+  "open": 1797188400,
+  "close": 1797192000,
+  "spot_open": 47966.77,
+  "strikes": [
+   47900,
+   48000,
+   48100
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1315-T47899.99",
+   "KXBTCD-26DEC1315-T47999.99",
+   "KXBTCD-26DEC1315-T48099.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1315-T47899.99,KXBTCD-26DEC1315-T47999.99,KXBTCD-26DEC1315-T48099.99&start_ts=1797188400&end_ts=1797192000&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1316",
+  "day": "13",
+  "hour_est": 16,
+  "open": 1797192000,
+  "close": 1797195600,
+  "spot_open": 47903.71,
+  "strikes": [
+   47800,
+   47900,
+   48000
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1316-T47799.99",
+   "KXBTCD-26DEC1316-T47899.99",
+   "KXBTCD-26DEC1316-T47999.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1316-T47799.99,KXBTCD-26DEC1316-T47899.99,KXBTCD-26DEC1316-T47999.99&start_ts=1797192000&end_ts=1797195600&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1317",
+  "day": "13",
+  "hour_est": 17,
+  "open": 1797195600,
+  "close": 1797199200,
+  "spot_open": 47923.03,
+  "strikes": [
+   47800,
+   47900,
+   48000
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1317-T47799.99",
+   "KXBTCD-26DEC1317-T47899.99",
+   "KXBTCD-26DEC1317-T47999.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1317-T47799.99,KXBTCD-26DEC1317-T47899.99,KXBTCD-26DEC1317-T47999.99&start_ts=1797195600&end_ts=1797199200&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1318",
+  "day": "13",
+  "hour_est": 18,
+  "open": 1797199200,
+  "close": 1797202800,
+  "spot_open": 47929.07,
+  "strikes": [
+   47800,
+   47900,
+   48000
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1318-T47799.99",
+   "KXBTCD-26DEC1318-T47899.99",
+   "KXBTCD-26DEC1318-T47999.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1318-T47799.99,KXBTCD-26DEC1318-T47899.99,KXBTCD-26DEC1318-T47999.99&start_ts=1797199200&end_ts=1797202800&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1319",
+  "day": "13",
+  "hour_est": 19,
+  "open": 1797202800,
+  "close": 1797206400,
+  "spot_open": 47744.45,
+  "strikes": [
+   47600,
+   47700,
+   47800
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1319-T47599.99",
+   "KXBTCD-26DEC1319-T47699.99",
+   "KXBTCD-26DEC1319-T47799.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1319-T47599.99,KXBTCD-26DEC1319-T47699.99,KXBTCD-26DEC1319-T47799.99&start_ts=1797202800&end_ts=1797206400&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1320",
+  "day": "13",
+  "hour_est": 20,
+  "open": 1797206400,
+  "close": 1797210000,
+  "spot_open": 47559.72,
+  "strikes": [
+   47500,
+   47600,
+   47700
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1320-T47499.99",
+   "KXBTCD-26DEC1320-T47599.99",
+   "KXBTCD-26DEC1320-T47699.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1320-T47499.99,KXBTCD-26DEC1320-T47599.99,KXBTCD-26DEC1320-T47699.99&start_ts=1797206400&end_ts=1797210000&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1321",
+  "day": "13",
+  "hour_est": 21,
+  "open": 1797210000,
+  "close": 1797213600,
+  "spot_open": 47719.61,
+  "strikes": [
+   47600,
+   47700,
+   47800
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1321-T47599.99",
+   "KXBTCD-26DEC1321-T47699.99",
+   "KXBTCD-26DEC1321-T47799.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1321-T47599.99,KXBTCD-26DEC1321-T47699.99,KXBTCD-26DEC1321-T47799.99&start_ts=1797210000&end_ts=1797213600&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1322",
+  "day": "13",
+  "hour_est": 22,
+  "open": 1797213600,
+  "close": 1797217200,
+  "spot_open": 47117.31,
+  "strikes": [
+   47000,
+   47100,
+   47200
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1322-T46999.99",
+   "KXBTCD-26DEC1322-T47099.99",
+   "KXBTCD-26DEC1322-T47199.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1322-T46999.99,KXBTCD-26DEC1322-T47099.99,KXBTCD-26DEC1322-T47199.99&start_ts=1797213600&end_ts=1797217200&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1323",
+  "day": "13",
+  "hour_est": 23,
+  "open": 1797217200,
+  "close": 1797220800,
+  "spot_open": 47645.1,
+  "strikes": [
+   47500,
+   47600,
+   47700
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1323-T47499.99",
+   "KXBTCD-26DEC1323-T47599.99",
+   "KXBTCD-26DEC1323-T47699.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1323-T47499.99,KXBTCD-26DEC1323-T47599.99,KXBTCD-26DEC1323-T47699.99&start_ts=1797217200&end_ts=1797220800&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1600",
+  "day": "16",
+  "hour_est": 0,
+  "open": 1797393600,
+  "close": 1797397200,
+  "spot_open": 44769.43,
+  "strikes": [
+   44700,
+   44800,
+   44900
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1600-T44699.99",
+   "KXBTCD-26DEC1600-T44799.99",
+   "KXBTCD-26DEC1600-T44899.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1600-T44699.99,KXBTCD-26DEC1600-T44799.99,KXBTCD-26DEC1600-T44899.99&start_ts=1797393600&end_ts=1797397200&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1601",
+  "day": "16",
+  "hour_est": 1,
+  "open": 1797397200,
+  "close": 1797400800,
+  "spot_open": 44991.91,
+  "strikes": [
+   44900,
+   45000,
+   45100
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1601-T44899.99",
+   "KXBTCD-26DEC1601-T44999.99",
+   "KXBTCD-26DEC1601-T45099.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1601-T44899.99,KXBTCD-26DEC1601-T44999.99,KXBTCD-26DEC1601-T45099.99&start_ts=1797397200&end_ts=1797400800&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1602",
+  "day": "16",
+  "hour_est": 2,
+  "open": 1797400800,
+  "close": 1797404400,
+  "spot_open": 44698.84,
+  "strikes": [
+   44600,
+   44700,
+   44800
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1602-T44599.99",
+   "KXBTCD-26DEC1602-T44699.99",
+   "KXBTCD-26DEC1602-T44799.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1602-T44599.99,KXBTCD-26DEC1602-T44699.99,KXBTCD-26DEC1602-T44799.99&start_ts=1797400800&end_ts=1797404400&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1603",
+  "day": "16",
+  "hour_est": 3,
+  "open": 1797404400,
+  "close": 1797408000,
+  "spot_open": 44335.93,
+  "strikes": [
+   44200,
+   44300,
+   44400
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1603-T44199.99",
+   "KXBTCD-26DEC1603-T44299.99",
+   "KXBTCD-26DEC1603-T44399.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1603-T44199.99,KXBTCD-26DEC1603-T44299.99,KXBTCD-26DEC1603-T44399.99&start_ts=1797404400&end_ts=1797408000&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1604",
+  "day": "16",
+  "hour_est": 4,
+  "open": 1797408000,
+  "close": 1797411600,
+  "spot_open": 44509.95,
+  "strikes": [
+   44400,
+   44500,
+   44600
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1604-T44399.99",
+   "KXBTCD-26DEC1604-T44499.99",
+   "KXBTCD-26DEC1604-T44599.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1604-T44399.99,KXBTCD-26DEC1604-T44499.99,KXBTCD-26DEC1604-T44599.99&start_ts=1797408000&end_ts=1797411600&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1605",
+  "day": "16",
+  "hour_est": 5,
+  "open": 1797411600,
+  "close": 1797415200,
+  "spot_open": 44216.69,
+  "strikes": [
+   44100,
+   44200,
+   44300
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1605-T44099.99",
+   "KXBTCD-26DEC1605-T44199.99",
+   "KXBTCD-26DEC1605-T44299.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1605-T44099.99,KXBTCD-26DEC1605-T44199.99,KXBTCD-26DEC1605-T44299.99&start_ts=1797411600&end_ts=1797415200&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1606",
+  "day": "16",
+  "hour_est": 6,
+  "open": 1797415200,
+  "close": 1797418800,
+  "spot_open": 43741.31,
+  "strikes": [
+   43600,
+   43700,
+   43800
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1606-T43599.99",
+   "KXBTCD-26DEC1606-T43699.99",
+   "KXBTCD-26DEC1606-T43799.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1606-T43599.99,KXBTCD-26DEC1606-T43699.99,KXBTCD-26DEC1606-T43799.99&start_ts=1797415200&end_ts=1797418800&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1607",
+  "day": "16",
+  "hour_est": 7,
+  "open": 1797418800,
+  "close": 1797422400,
+  "spot_open": 43636.08,
+  "strikes": [
+   43500,
+   43600,
+   43700
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1607-T43499.99",
+   "KXBTCD-26DEC1607-T43599.99",
+   "KXBTCD-26DEC1607-T43699.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1607-T43499.99,KXBTCD-26DEC1607-T43599.99,KXBTCD-26DEC1607-T43699.99&start_ts=1797418800&end_ts=1797422400&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1608",
+  "day": "16",
+  "hour_est": 8,
+  "open": 1797422400,
+  "close": 1797426000,
+  "spot_open": 43861.68,
+  "strikes": [
+   43800,
+   43900,
+   44000
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1608-T43799.99",
+   "KXBTCD-26DEC1608-T43899.99",
+   "KXBTCD-26DEC1608-T43999.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1608-T43799.99,KXBTCD-26DEC1608-T43899.99,KXBTCD-26DEC1608-T43999.99&start_ts=1797422400&end_ts=1797426000&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1609",
+  "day": "16",
+  "hour_est": 9,
+  "open": 1797426000,
+  "close": 1797429600,
+  "spot_open": 44096.99,
+  "strikes": [
+   44000,
+   44100,
+   44200
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1609-T43999.99",
+   "KXBTCD-26DEC1609-T44099.99",
+   "KXBTCD-26DEC1609-T44199.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1609-T43999.99,KXBTCD-26DEC1609-T44099.99,KXBTCD-26DEC1609-T44199.99&start_ts=1797426000&end_ts=1797429600&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1614",
+  "day": "16",
+  "hour_est": 14,
+  "open": 1797444000,
+  "close": 1797447600,
+  "spot_open": 42645.55,
+  "strikes": [
+   42500,
+   42600,
+   42700
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1614-T42499.99",
+   "KXBTCD-26DEC1614-T42599.99",
+   "KXBTCD-26DEC1614-T42699.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1614-T42499.99,KXBTCD-26DEC1614-T42599.99,KXBTCD-26DEC1614-T42699.99&start_ts=1797444000&end_ts=1797447600&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1615",
+  "day": "16",
+  "hour_est": 15,
+  "open": 1797447600,
+  "close": 1797451200,
+  "spot_open": 43337.19,
+  "strikes": [
+   43200,
+   43300,
+   43400
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1615-T43199.99",
+   "KXBTCD-26DEC1615-T43299.99",
+   "KXBTCD-26DEC1615-T43399.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1615-T43199.99,KXBTCD-26DEC1615-T43299.99,KXBTCD-26DEC1615-T43399.99&start_ts=1797447600&end_ts=1797451200&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1616",
+  "day": "16",
+  "hour_est": 16,
+  "open": 1797451200,
+  "close": 1797454800,
+  "spot_open": 43732.0,
+  "strikes": [
+   43600,
+   43700,
+   43800
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1616-T43599.99",
+   "KXBTCD-26DEC1616-T43699.99",
+   "KXBTCD-26DEC1616-T43799.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1616-T43599.99,KXBTCD-26DEC1616-T43699.99,KXBTCD-26DEC1616-T43799.99&start_ts=1797451200&end_ts=1797454800&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1617",
+  "day": "16",
+  "hour_est": 17,
+  "open": 1797454800,
+  "close": 1797458400,
+  "spot_open": 43688.66,
+  "strikes": [
+   43600,
+   43700,
+   43800
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1617-T43599.99",
+   "KXBTCD-26DEC1617-T43699.99",
+   "KXBTCD-26DEC1617-T43799.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1617-T43599.99,KXBTCD-26DEC1617-T43699.99,KXBTCD-26DEC1617-T43799.99&start_ts=1797454800&end_ts=1797458400&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1618",
+  "day": "16",
+  "hour_est": 18,
+  "open": 1797458400,
+  "close": 1797462000,
+  "spot_open": 43928.88,
+  "strikes": [
+   43800,
+   43900,
+   44000
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1618-T43799.99",
+   "KXBTCD-26DEC1618-T43899.99",
+   "KXBTCD-26DEC1618-T43999.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1618-T43799.99,KXBTCD-26DEC1618-T43899.99,KXBTCD-26DEC1618-T43999.99&start_ts=1797458400&end_ts=1797462000&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1619",
+  "day": "16",
+  "hour_est": 19,
+  "open": 1797462000,
+  "close": 1797465600,
+  "spot_open": 43842.06,
+  "strikes": [
+   43700,
+   43800,
+   43900
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1619-T43699.99",
+   "KXBTCD-26DEC1619-T43799.99",
+   "KXBTCD-26DEC1619-T43899.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1619-T43699.99,KXBTCD-26DEC1619-T43799.99,KXBTCD-26DEC1619-T43899.99&start_ts=1797462000&end_ts=1797465600&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1620",
+  "day": "16",
+  "hour_est": 20,
+  "open": 1797465600,
+  "close": 1797469200,
+  "spot_open": 44013.36,
+  "strikes": [
+   43900,
+   44000,
+   44100
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1620-T43899.99",
+   "KXBTCD-26DEC1620-T43999.99",
+   "KXBTCD-26DEC1620-T44099.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1620-T43899.99,KXBTCD-26DEC1620-T43999.99,KXBTCD-26DEC1620-T44099.99&start_ts=1797465600&end_ts=1797469200&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1621",
+  "day": "16",
+  "hour_est": 21,
+  "open": 1797469200,
+  "close": 1797472800,
+  "spot_open": 44403.04,
+  "strikes": [
+   44300,
+   44400,
+   44500
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1621-T44299.99",
+   "KXBTCD-26DEC1621-T44399.99",
+   "KXBTCD-26DEC1621-T44499.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1621-T44299.99,KXBTCD-26DEC1621-T44399.99,KXBTCD-26DEC1621-T44499.99&start_ts=1797469200&end_ts=1797472800&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1622",
+  "day": "16",
+  "hour_est": 22,
+  "open": 1797472800,
+  "close": 1797476400,
+  "spot_open": 44968.8,
+  "strikes": [
+   44900,
+   45000,
+   45100
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1622-T44899.99",
+   "KXBTCD-26DEC1622-T44999.99",
+   "KXBTCD-26DEC1622-T45099.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1622-T44899.99,KXBTCD-26DEC1622-T44999.99,KXBTCD-26DEC1622-T45099.99&start_ts=1797472800&end_ts=1797476400&period_interval=1"
+ },
+ {
+  "event": "KXBTCD-26DEC1623",
+  "day": "16",
+  "hour_est": 23,
+  "open": 1797476400,
+  "close": 1797480000,
+  "spot_open": 44697.74,
+  "strikes": [
+   44600,
+   44700,
+   44800
+  ],
+  "tickers": [
+   "KXBTCD-26DEC1623-T44599.99",
+   "KXBTCD-26DEC1623-T44699.99",
+   "KXBTCD-26DEC1623-T44799.99"
+  ],
+  "url": "https://external-api.kalshi.com/trade-api/v2/markets/candlesticks?market_tickers=KXBTCD-26DEC1623-T44599.99,KXBTCD-26DEC1623-T44699.99,KXBTCD-26DEC1623-T44799.99&start_ts=1797476400&end_ts=1797480000&period_interval=1"
+ }
+]

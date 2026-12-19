@@ -1,0 +1,3 @@
+btc minute starting 1797429960: two reads 43690.57 and 42690.57; kept 43690.57 (closer to neighbors)
+btc minute starting 1797432420: two reads 43549.51 and 43412.34; kept 43412.34 (closer to neighbors)
+ladder check: dropped 3 of 2880 contract-minutes
